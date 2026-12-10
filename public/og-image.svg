@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#10110f"/>
+      <stop offset=".58" stop-color="#1b1b16"/>
+      <stop offset="1" stop-color="#282317"/>
+    </linearGradient>
+    <radialGradient id="glass" cx=".28" cy=".2" r=".82">
+      <stop stop-color="#fff3ba"/>
+      <stop offset=".35" stop-color="#e8c66c"/>
+      <stop offset=".72" stop-color="#a57f2e"/>
+      <stop offset="1" stop-color="#352b18"/>
+    </radialGradient>
+    <linearGradient id="type" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#fff0b4"/>
+      <stop offset="1" stop-color="#d8ae4a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="920" cy="320" r="205" fill="#d2a83e" opacity=".08"/>
+  <circle cx="920" cy="320" r="141" fill="url(#glass)" opacity=".93"/>
+  <ellipse cx="920" cy="320" rx="260" ry="78" fill="none" stroke="#f5d477" stroke-opacity=".62" stroke-width="2" transform="rotate(-27 920 320)"/>
+  <ellipse cx="920" cy="320" rx="218" ry="103" fill="none" stroke="#fff4c2" stroke-opacity=".28" stroke-width="1.5" transform="rotate(42 920 320)"/>
+  <rect x="86" y="74" width="47" height="47" rx="15" fill="#e8c66c"/>
+  <text x="96" y="108" fill="#171611" font-family="Georgia,serif" font-size="31" font-weight="600">α</text>
+  <path d="M121 82v12m-6-6h12" stroke="#171611" stroke-linecap="round" stroke-width="2.5"/>
+  <text x="150" y="107" fill="#f3efe5" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700" letter-spacing="-.5">Alpha Plus</text>
+  <text x="88" y="286" fill="#f3efe5" font-family="Georgia,serif" font-size="70" font-weight="500" letter-spacing="-3">Software, found</text>
+  <text x="88" y="371" fill="url(#type)" font-family="Georgia,serif" font-size="78" font-style="italic" font-weight="500" letter-spacing="-3">with intention.</text>
+  <text x="92" y="438" fill="#c0bbad" font-family="Segoe UI,Arial,sans-serif" font-size="20">A considered home for Windows and Android releases.</text>
+  <text x="92" y="560" fill="#c9bd91" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3">BROWSE · COMPARE · DOWNLOAD</text>
+</svg>

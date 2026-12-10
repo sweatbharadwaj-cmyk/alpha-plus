@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sweatbharadwaj-cmyk.github.io/alpha-plus/sitemap.xml
